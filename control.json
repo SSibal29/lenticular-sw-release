@@ -5,16 +5,15 @@
   "LSW-7LFW-MHW4": "active"
  },
  "release": {
-  "version": "2026.12.14-1207",
-  "url": "https://raw.githubusercontent.com/SSibal29/lenticular-sw-release/download/LenticularSW-2026.12.14-1207.zip",
-  "sha256": "60fa4a1e58b75f2801111e3690465ff3d5784e1ee69792a74dca8b9baaf82e1c",
+  "version": "2026.12.14-1249",
+  "url": "https://raw.githubusercontent.com/SSibal29/lenticular-sw-release/download/LenticularSW-2026.12.14-1249.zip",
+  "sha256": "6f02981b3deeca0177313a4dba9947208b1ef6d62b789c8266e7994ecabfb024",
   "mode": "auto",
   "targets": "all",
-  "sent": "2026-12-14 12:19",
-  "size": 63253587,
-  "notes": "테스트"
+  "sent": "2026-12-14 13:00",
+  "size": 63239156
  },
- "updated": "2026-12-14 12:32",
+ "updated": "2026-12-14 13:00",
  "feedback": {
   "repo": "SSibal29/lenticular-sw-feedback",
   "key": "SyN-u_VQlv9r-rJ6fjotMf48_cg8tQXrc2tXF7KalRmdqkhkbzVVWlPVwZzHIKwG_PH-KYI_PspymzsgqvrmHBDIzQorpSIe0_p2yUCmAyCCklm4FhsWdKxjhmIB"
