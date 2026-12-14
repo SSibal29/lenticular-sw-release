@@ -2,7 +2,7 @@
  "schema": "lsw-control/1",
  "default": "paused",
  "codes": {
-  "LSW-UY9H-G5W6": "active"
+  "LSW-7LFW-MHW4": "active"
  },
  "release": {
   "version": "2026.12.14-1207",
@@ -14,7 +14,7 @@
   "size": 63253587,
   "notes": "테스트"
  },
- "updated": "2026-12-14 12:19",
+ "updated": "2026-12-14 12:25",
  "feedback": {
   "repo": "SSibal29/lenticular-sw-feedback",
   "key": "SyN-u_VQlv9r-rJ6fjotMf48_cg8tQXrc2tXF7KalRmdqkhkbzVVWlPVwZzHIKwG_PH-KYI_PspymzsgqvrmHBDIzQorpSIe0_p2yUCmAyCCklm4FhsWdKxjhmIB"
