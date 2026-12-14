@@ -1,9 +1,11 @@
 {
  "schema": "lsw-control/1",
  "default": "paused",
- "codes": {},
+ "codes": {
+  "LSW-UY9H-G5W6": "active"
+ },
  "release": null,
- "updated": "2026-12-10 13:18",
+ "updated": "2026-12-14 10:26",
  "feedback": {
   "repo": "SSibal29/lenticular-sw-feedback",
   "key": "SyN-u_VQlv9r-rJ6fjotMf48_cg8tQXrc2tXF7KalRmdqkhkbzVVWlPVwZzHIKwG_PH-KYI_PspymzsgqvrmHBDIzQorpSIe0_p2yUCmAyCCklm4FhsWdKxjhmIB"
