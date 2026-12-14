@@ -4,8 +4,17 @@
  "codes": {
   "LSW-UY9H-G5W6": "active"
  },
- "release": null,
- "updated": "2026-12-14 10:26",
+ "release": {
+  "version": "2026.12.14-1111",
+  "url": "https://raw.githubusercontent.com/SSibal29/lenticular-sw-release/download/LenticularSW-2026.12.14-1111.zip",
+  "sha256": "f1ba9db6604f018f9ae6fefd048ee4919a1bfadcf016224b898855f742609dd1",
+  "mode": "auto",
+  "targets": "all",
+  "sent": "2026-12-14 11:23",
+  "size": 63252211,
+  "notes": "아이콘 테스트"
+ },
+ "updated": "2026-12-14 11:23",
  "feedback": {
   "repo": "SSibal29/lenticular-sw-feedback",
   "key": "SyN-u_VQlv9r-rJ6fjotMf48_cg8tQXrc2tXF7KalRmdqkhkbzVVWlPVwZzHIKwG_PH-KYI_PspymzsgqvrmHBDIzQorpSIe0_p2yUCmAyCCklm4FhsWdKxjhmIB"
